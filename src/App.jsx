@@ -1,6 +1,6 @@
 import './App.css';
-import Home from './pages/Home.js';
-import CV from './pages/CV.js';
+import Home from './pages/Home.jsx';
+import CV from './pages/CV.jsx';
 import React, { useEffect } from 'react';
 import {
   BrowserRouter as Router,
